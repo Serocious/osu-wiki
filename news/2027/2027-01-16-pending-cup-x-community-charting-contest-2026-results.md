@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Pending Cup × Community Charting Contest 2026
+title: Pending Cup × Community Charting Contest 2026 Results
 date: 2027-01-16 06:00:00 +0800
 series: community_contests
 ---

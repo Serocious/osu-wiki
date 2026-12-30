@@ -23,7 +23,7 @@ With the preamble out of the way, let's dive into the results of each game mode!
 
 We can now fairly say that PDC actually stands for "Panda Cup" after ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334) secured their first W in PDC!
 
-Imagine having to work on both [Killing Time](https://osu.ppy.sh/beatmapsets/2654516) and this at the same time, yet STILL nailing both perfectly.
+Imagine having to work on both [Killing Time](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238) and this at the same time, yet STILL nailing both perfectly.
 
 Stay tuned for this [SIRAPH APPRECIATION TEAM MAPSET](https://osu.ppy.sh/beatmapsets/2677906) to get ranked, featuring some of the highest-ranked entries. Congrats to ::{ flag=CN }:: [Uruha Migaki](https://osu.ppy.sh/users/21573458) (#2) and ::{ flag=AR }:: [Lince Cosmico](https://osu.ppy.sh/users/6070370) (#3) for making it onto the podium too! If you're a true siraph fan, you gotta play all these amazing entries!
 

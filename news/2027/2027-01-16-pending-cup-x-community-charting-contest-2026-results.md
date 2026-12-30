@@ -86,7 +86,8 @@ This top 3 was deemed one of the most stacked lineups by the judges, proving jus
 01:39:186 (5) - damn
 02:36:363 (1) - perfect ender
 uhhh I don't think I have much to say, this was amazing. 100% one of my favourites both for this song and this contest wow
-—-kevincela-
+
+— -kevincela-
 
 ## Community Charting Contest Results
 

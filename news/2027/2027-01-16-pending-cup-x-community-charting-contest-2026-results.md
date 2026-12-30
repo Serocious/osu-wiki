@@ -156,7 +156,7 @@ View the entire contest point leaderboards [on the wiki](/wiki/Contests/Contest_
 
 ---
 
-For detailed scoring and judging, please check the contest listings ([PDC](https://osu.ppy.sh/community/contests/288) and [CCC](https://osu.ppy.sh/community/contests/289)) for the full results. You may also check our recent [video premiere](https://youtu.be/FvK4LjrBQms) for the full finalist showcase.
+For detailed scoring and judging, please check the contest listings ([osu!](https://osu.ppy.sh/community/contests/288) / [osu!mania](https://osu.ppy.sh/community/contests/289)) for the full results. You may also check our recent [video premiere](https://youtu.be/FvK4LjrBQms) for the full finalist showcase.
 
 Congratulations to all the winners, thank you to the composers for their incredible work, and thank you to everyone who participated and supported!
 

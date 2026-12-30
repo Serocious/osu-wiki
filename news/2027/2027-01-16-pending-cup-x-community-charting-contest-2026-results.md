@@ -11,7 +11,7 @@ Two communities, one contest: Pending Cup and the Community Charting Contest joi
 
 The 14th iteration of Pending Cup has concluded, and this time, we weren't alone! Following last year's success, we joined forces with the Community Charting Contest to bring osu! and osu!mania mappers together under one banner. With a total of 122 entries across both game modes (64 for osu! and 58 for osu!mania), the community has once again proven its passion and kept the momentum unstoppable!
 
-This contest was announced back [in August](news/2026/2026-08-21-pending-cup-x-community-charting-contest-2026.md). In case you missed it, Pending Cup is originally a Chinese mapping contest, which had its first iteration in 2013 held by NatsumeRin. The Community Charting Contest shares those roots: formerly known as the Chinese Charting Contest, it has built its reputation within the osu!mania scene, and this year it opened its doors to international participants for the very first time. Though our game modes may differ, both contests share the same core value: encouraging creative mapping and finding new talent across the entire mapping community.
+This contest was announced back [in August](news/2026/2026-08-21-pending-cup-x-community-charting-contest-2026.md). In case you missed it, Pending Cup is originally a Chinese mapping contest, which had its first iteration in 2013 held by ::{ flag=CN }:: [NatsumeRin](https://osu.ppy.sh/users/151679). The Community Charting Contest shares those roots: formerly known as the Chinese Charting Contest, it has built its reputation within the osu!mania scene, and this year it opened its doors to international participants for the very first time. Though our game modes may differ, both contests share the same core value: encouraging creative mapping and finding new talent across the entire mapping community.
 
 With the preamble out of the way, let's dive into the results of each game mode!
 
@@ -25,7 +25,7 @@ We can now fairly say that PDC actually stands for "Panda Cup" after ::{ flag=GB
 
 Imagine having to work on both [Killing Time](https://osu.ppy.sh/beatmapsets/2654516) and this at the same time, yet STILL nailing both perfectly.
 
-Stay tuned for this SIRAPH APPRECIATION TEAM MAPSET to get ranked, featuring some of the highest-ranked entries. Congrats to ::{ flag=CN }:: [Uruha Migaki](https://osu.ppy.sh/users/21573458) (#2) and ::{ flag=AR }:: [Lince Cosmico](https://osu.ppy.sh/users/6070370) (#3) for making it onto the podium too! If you're a true siraph fan, you gotta play all these amazing entries!
+Stay tuned for this [SIRAPH APPRECIATION TEAM MAPSET](https://osu.ppy.sh/beatmapsets/2677906) to get ranked, featuring some of the highest-ranked entries. Congrats to ::{ flag=CN }:: [Uruha Migaki](https://osu.ppy.sh/users/21573458) (#2) and ::{ flag=AR }:: [Lince Cosmico](https://osu.ppy.sh/users/6070370) (#3) for making it onto the podium too! If you're a true siraph fan, you gotta play all these amazing entries!
 
 <div align="center" class="osu-md__paragraph">
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/G_t_clMwZP0" frameborder="0" allowfullscreen></iframe>

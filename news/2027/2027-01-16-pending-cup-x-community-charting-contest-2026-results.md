@@ -28,7 +28,7 @@ Imagine having to work on both [Killing Time](https://osu.ppy.sh/beatmapsets/265
 Stay tuned for this [SIRAPH APPRECIATION TEAM MAPSET](https://osu.ppy.sh/beatmapsets/2677906) to get ranked, featuring some of the highest-ranked entries. Congrats to ::{ flag=CN }:: [Uruha Migaki](https://osu.ppy.sh/users/21573458) (#2) and ::{ flag=AR }:: [Lince Cosmico](https://osu.ppy.sh/users/6070370) (#3) for making it onto the podium too! If you're a true siraph fan, you gotta play all these amazing entries!
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/4YI51jLT364" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/4YI51jLT364" frameborder="0" allowfullscreen></iframe>
 </div>
 
 > I loved how modern your take on grid snapping felt. The sliders at 02:11:740 (1) and 02:12:282 (3) fit so naturally that even the switch to off-grid mapping felt seamless. That was what made this my favourite entry for Noctua.
@@ -49,7 +49,7 @@ My top pick for this song. Really nice work
 Make sure to check out the entries by ::{ flag=FR }:: [Blacky Design](https://osu.ppy.sh/users/11540165) (#2) and ::{ flag=CL }:: [nrike](https://osu.ppy.sh/users/14450486) (#3) too! This was the closest matchup among all three tracks, each with its own distinct theme, offering three completely different experiences!
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/tQHo3bxDx5I" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/tQHo3bxDx5I" frameborder="0" allowfullscreen></iframe>
 </div>
 
 > holy cats! that's a lot of cats. this map demonstrates a mature grasp of the graphical style, executed in a cohesive, geometric manner. sections are well structured with specific ideas in mind, using matching shapes and SV changes to represent the texture and the intensity of the music and to drive the desired movement on top of the visual delivery - excellent work. overall a really well thought-out entry.
@@ -73,7 +73,7 @@ Fresh off their victory in o!bwc 2026, ::{ flag=CN }:: [YeLing](https://osu.ppy.
 This top 3 was deemed one of the most stacked lineups by the judges, proving just how good the entries from ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529) (#2) and ::{ flag=CN }:: [kiriyuu](https://osu.ppy.sh/users/32979150) (#3) are, so make sure to check them out!
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/Tj5XYKj7iqE" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/Tj5XYKj7iqE" frameborder="0" allowfullscreen></iframe>
 </div>
 
 > i really love the vibe this map gives off. the whole thing is planned out super well, even though a lot of the sliders go pretty crazy, it never feels messy or chaotic.
@@ -95,30 +95,36 @@ uhhh I don't think I have much to say, this was amazing. 100% one of my favourit
 
 ### siraph - Noctua winner - [caracol](https://osu.ppy.sh/users/10764851)
 
-**TBC**
+At a time that is keen on complicated and fancy vocal expression, ::{ flag=PL }:: [caracol](https://osu.ppy.sh/users/10764851) stands out for its simplicity and understated approach, qualities that earned it unanimous praise from the judges for its evocative expression of emotion and atmosphere.
+
+However, the creative concept of ::{ flag=CN }:: [Hoshimegu Mio](https://osu.ppy.sh/users/17753835) (#2) for the 7K LN style and the best playability side of ::{ flag=ID }:: [Pyra-san](https://osu.ppy.sh/users/31126430)'s (#3) 4K generic one are both excellent works.
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/oa-WsnpNRsQ" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/oa-WsnpNRsQ" frameborder="0" allowfullscreen></iframe>
 </div>
 
 **TBC**
 
 ### Tedjimo yomigY - Acacia winner - [Nicknem_](https://osu.ppy.sh/users/16615040)
 
-**TBC**
+Precise expression, considered layout, and a delightful experience — all carried throughout this beatmap by ::{flag=KR}:: [Nicknem_](https://osu.ppy.sh/users/16615040). A lighthearted melody with a pleasant jazz style is just sitting squarely within the wheelhouse of his creation style with no doubt.
+
+The standout anti-meta 6K map from ::{ flag=CN }:: [Nacl83333736](https://osu.ppy.sh/users/24371422) (#2) and uniqueness 7K creative map from ::{ flag=CN }:: [Seiran-](https://osu.ppy.sh/users/14351534) (#3) also deserved to be enjoyed.
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/WgfNo1sxs7A" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/WgfNo1sxs7A" frameborder="0" allowfullscreen></iframe>
 </div>
 
 **TBC**
 
 ### V0iD - Syabaritious Sensoriam winner - [tyrcs](https://osu.ppy.sh/users/13026904)
 
-**TBC**
+Words fail me when trying to capture how remarkable ::{flag=CN}:: [tyrcs](https://osu.ppy.sh/users/13026904) is, as expected by many, this result comes as no shock, but SHOCKING. Securing first in every one of the four categories alongside an exceptional standardized score of 8.24, he stands far beyond the reach of his fellow contestants. He is thoroughly deserving of the "Grand Winner" award.
+
+Also don't miss another 7K map from ::{ flag=CN }:: [-GRJ-](https://osu.ppy.sh/users/29957843) (#2) and 4K map from ::{ flag=CN }:: [chy030_ft_pH5_6](https://osu.ppy.sh/users/9492856), which are filled with a unique sense of design thought there.
 
 <div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://youtu.be/rCGuUW5bhVc" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/rCGuUW5bhVc" frameborder="0" allowfullscreen></iframe>
 </div>
 
 **TBC**
@@ -161,4 +167,4 @@ For detailed scoring and judging, please check the contest listings ([osu!](http
 
 Congratulations to all the winners, thank you to the composers for their incredible work, and thank you to everyone who participated and supported!
 
-—Breakrio, Chaoslitz, FcEazy, gzdongsheng, iBell, Mafumafu, and seros 
+—Breakrio, Chaoslitz, FcEazy, gzdongsheng, iBell, Mafumafu, and seros

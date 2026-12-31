@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Pending Cup × Community Charting Contest 2026 Results
-date: 2027-01-16 06:00:00 +0800
+date: 2027-01-09 06:00:00 +0800
 series: community_contests
 ---
 
@@ -103,7 +103,13 @@ However, the creative concept of ::{ flag=CN }:: [Hoshimegu Mio](https://osu.ppy
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/oa-WsnpNRsQ" frameborder="0" allowfullscreen></iframe>
 </div>
 
-**TBC**
+> The vocal dump approach to this song is something I personally found very hard to execute given the BPM and calmness of the song, but this manages to tackle that very nicely. The use of minijacks for some of the vocals is a good way to tone it down, so I do think this matches the intensity nicely. Although, out of everything.
+
+—elexire
+
+> An almost perfect vocal dump chart. Every element of the song is represented just right. I really loved this.
+
+—Hylotl
 
 ### Tedjimo yomigY - Acacia winner - [Nicknem_](https://osu.ppy.sh/users/16615040)
 
@@ -115,7 +121,13 @@ The standout anti-meta 6K map from ::{ flag=AU }:: [Nacl83333736](https://osu.pp
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/WgfNo1sxs7A" frameborder="0" allowfullscreen></iframe>
 </div>
 
-**TBC**
+> A cool LN entry. The concept is clear and well developed, and the aesthetic is handled nicely throughout. Great work!
+
+—Ilham
+
+> ngl this feels so fun to play with, the representation is on spot, fitting pretty well with the pitch, good job
+
+—Akasha-
 
 ### V0iD - Syabaritious Sensoriam winner - [tyrcs](https://osu.ppy.sh/users/13026904)
 
@@ -127,7 +139,13 @@ Also don't miss another 7K map from ::{ flag=CN }:: [-GRJ-](https://osu.ppy.sh/u
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/rCGuUW5bhVc" frameborder="0" allowfullscreen></iframe>
 </div>
 
-**TBC**
+> There's not much else to say. the chart itself is well-structured and wonderfully executed. The patterns are thoughtfully designed and articulated, capturing the nuances of the music exceptionally well! They're also aesthetically pleasing while covering a wide variety of skillsets. 
+
+—\_Kobii
+
+> Great use of long notes and rice for the dubstep sounds. Very challenging.
+
+—Blocko
 
 ### Track prizes
 
@@ -167,4 +185,4 @@ For detailed scoring and judging, please check the contest listings ([osu!](http
 
 Congratulations to all the winners, thank you to the composers for their incredible work, and thank you to everyone who participated and supported!
 
-—Breakrio, Chaoslitz, FcEazy, gzdongsheng, iBell, Mafumafu, and seros 
+—Breakrio, Chaoslitz, FcEazy, gzdongsheng, iBell, Mafumafu, and seros

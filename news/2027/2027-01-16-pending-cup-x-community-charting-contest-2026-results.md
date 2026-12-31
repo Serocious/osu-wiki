@@ -95,7 +95,7 @@ uhhh I don't think I have much to say, this was amazing. 100% one of my favourit
 
 ### siraph - Noctua winner - [caracol](https://osu.ppy.sh/users/10764851)
 
-At a time that is keen on complicated and fancy vocal expression, ::{ flag=PL }:: [caracol](https://osu.ppy.sh/users/10764851) stands out for its simplicity and understated approach, qualities that earned it unanimous praise from the judges for its evocative expression of emotion and atmosphere.
+At a time that is keen on complicated and fancy vocal dump expressions, ::{ flag=PL }:: [caracol](https://osu.ppy.sh/users/10764851) stands out for its simplicity and understated approach, qualities that earned it unanimous praise from the judges for its evocative expression of emotion and atmosphere.
 
 However, the creative concept of ::{ flag=CN }:: [Hoshimegu Mio](https://osu.ppy.sh/users/17753835) (#2) for the 7K LN style and the best playability side of ::{ flag=ID }:: [Pyra-san](https://osu.ppy.sh/users/31126430)'s (#3) 4K generic one are both excellent works.
 
